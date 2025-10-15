@@ -1,0 +1,5 @@
+{
+  "name": "Refinador de Prompt Experto",
+  "description": "Una aplicación que utiliza la API de Gemini para refinar y mejorar tus prompts, convirtiéndolos en instrucciones expertas para modelos de IA generativa.",
+  "requestFramePermissions": []
+}
